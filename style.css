@@ -1,0 +1,138 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fff7fb;
+    margin: 0;
+}
+
+p {
+    color: #444444;
+    line-height: 1.8;
+}
+
+.menu {
+    background-color: #d88cb3;
+    overflow: auto;
+}
+
+.menu ul {
+    text-align: center;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    text-decoration: none;
+}
+
+.menu li {
+    display: inline-block;
+    width: 150px;
+    background-color: #ffffff;
+    padding: 10px;
+    margin: 4px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 20px;
+}
+
+.menu li a {
+    text-decoration: none;
+    color: #b14f7a;
+}
+
+.menu li a:hover {
+    color: #ffffff;
+}
+
+.menu li:hover {
+    background-color: #b14f7a;
+}
+
+.main {
+    overflow: auto;
+    background-color: #fff0f6;
+    text-align: center;
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+.main h1 {
+    color: #b14f7a;
+    font-size: 38px;
+}
+
+.main h2 {
+    margin-top: 40px;
+    margin-left: auto;
+    margin-right: auto;
+    width: 220px;
+    padding: 10px;
+    background-color: #f7b6d2;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+    border-radius: 30px;
+}
+
+.gallary {
+    overflow: auto;
+    background-color: #ffe3ef;
+    text-align: center;
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+.gallary h1 {
+    color: #b14f7a;
+    font-size: 35px;
+}
+
+.gallary img {
+    border-style: solid;
+    border-width: 3px;
+    border-color: #d88cb3;
+    border-radius: 20px;
+    margin: 10px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.footer {
+    overflow: auto;
+    background-color: #d88cb3;
+    text-align: center;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.footer h2 {
+    color: white;
+}
+
+.footer p {
+    color: #ffffff;
+}
+
+.footer ul {
+    text-align: center;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.footer li {
+    display: inline-block;
+    background-color: #ffffff;
+    padding: 10px;
+    margin: 4px;
+    text-align: center;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 20px;
+}
+
+.footer li a {
+    text-decoration: none;
+    color: #b14f7a;
+}
+
+.footer li:hover {
+    background-color: #f7b6d2;
+}
